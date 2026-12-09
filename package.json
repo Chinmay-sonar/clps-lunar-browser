@@ -9,6 +9,7 @@
     "build": "node runner.cjs build",
     "pack:gemini": "node scripts/pack-gemini-context.cjs",
     "lint": "oxlint",
+    "test": "node runner.cjs test",
     "preview": "node runner.cjs preview"
   },
   "dependencies": {
